@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;netstandard2.0</TargetFrameworks>
+    <RootNamespace>CycloneDX.CRA.Validator</RootNamespace>
+    <AssemblyName>CycloneDX.CRA.Validator</AssemblyName>
+    <Description>Validates CycloneDX SBOM documents against BSI TR-03183-2 v2.1.0 for EU Cyber Resilience Act compliance.</Description>
+    <PackageId>CycloneDX.CRA.Validator</PackageId>
+    <PackageTags>CycloneDX;SBOM;CRA;BSI;TR-03183;validation;compliance</PackageTags>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>CS1591</NoWarn>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="CycloneDX.CRA.Validator.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CycloneDX.Core" Version="[10.0.0,11.0.0)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\spdx-licenses.json" LogicalName="CycloneDX.CRA.Validator.Resources.spdx-licenses.json" />
+  </ItemGroup>
+
+  <!-- Polyfill for netstandard2.0: enable records and init-only properties -->
+  <ItemGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
+    <PackageReference Include="PolySharp" Version="1.15.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+  </ItemGroup>
+
+</Project>

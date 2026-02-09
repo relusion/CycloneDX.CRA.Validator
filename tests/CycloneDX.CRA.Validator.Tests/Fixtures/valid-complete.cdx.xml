@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bom xmlns="http://cyclonedx.org/schema/bom/1.6"
+     serialNumber="urn:uuid:3e671687-395b-41f5-a30f-a58921a69b79"
+     version="1">
+  <metadata>
+    <timestamp>2024-01-15T10:30:00Z</timestamp>
+    <authors>
+      <author>
+        <name>Dev Team</name>
+        <email>dev@mycompany.com</email>
+      </author>
+    </authors>
+    <component type="application" bom-ref="my-app-ref">
+      <name>my-app</name>
+      <version>1.0.0</version>
+      <purl>pkg:npm/my-app@1.0.0</purl>
+      <hashes>
+        <hash alg="SHA-256">a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <supplier>
+        <name>My Company</name>
+        <url>https://mycompany.com</url>
+        <contact>
+          <name>Dev Team</name>
+          <email>dev@mycompany.com</email>
+        </contact>
+      </supplier>
+      <properties>
+        <property name="bsi:component:executable">executable</property>
+        <property name="bsi:component:archive">no archive</property>
+        <property name="bsi:component:structured">structured</property>
+        <property name="bsi:component:filename">my-app.exe</property>
+        <property name="bsi:component:associatedLicences">MIT</property>
+      </properties>
+    </component>
+  </metadata>
+  <components>
+    <component type="library" bom-ref="express-ref">
+      <name>express</name>
+      <version>4.18.2</version>
+      <purl>pkg:npm/express@4.18.2</purl>
+      <hashes>
+        <hash alg="SHA-256">b1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <supplier>
+        <name>Express.js</name>
+        <url>https://expressjs.com</url>
+      </supplier>
+      <properties>
+        <property name="bsi:component:executable">non-executable</property>
+        <property name="bsi:component:archive">archive</property>
+        <property name="bsi:component:structured">structured</property>
+        <property name="bsi:component:filename">express.js</property>
+        <property name="bsi:component:associatedLicences">MIT</property>
+      </properties>
+    </component>
+  </components>
+  <dependencies>
+    <dependency ref="my-app-ref">
+      <dependency ref="express-ref"/>
+    </dependency>
+    <dependency ref="express-ref"/>
+  </dependencies>
+</bom>

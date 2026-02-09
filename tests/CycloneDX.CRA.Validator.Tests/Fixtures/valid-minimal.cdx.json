@@ -1,0 +1,51 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:5e671687-395b-41f5-a30f-a58921a69b79",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-01-15T10:30:00Z",
+    "component": {
+      "type": "application",
+      "name": "minimal-app",
+      "version": "0.1.0",
+      "bom-ref": "app-ref",
+      "purl": "pkg:npm/minimal-app@0.1.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "supplier": {
+        "name": "Dev",
+        "url": ["https://example.com"]
+      },
+      "properties": [
+        { "name": "bsi:component:executable", "value": "executable" },
+        { "name": "bsi:component:archive", "value": "no archive" },
+        { "name": "bsi:component:structured", "value": "structured" },
+        { "name": "bsi:component:associatedLicences", "value": "MIT" }
+      ]
+    },
+    "authors": [
+      {
+        "name": "Dev",
+        "email": "dev@example.com"
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "ref": "app-ref",
+      "dependsOn": []
+    }
+  ]
+}

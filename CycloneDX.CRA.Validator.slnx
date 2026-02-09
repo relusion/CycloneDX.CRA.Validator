@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CycloneDX.CRA.Validator.Tool/CycloneDX.CRA.Validator.Tool.csproj" />
+    <Project Path="src/CycloneDX.CRA.Validator/CycloneDX.CRA.Validator.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CycloneDX.CRA.Validator.Tests/CycloneDX.CRA.Validator.Tests.csproj" />
+    <Project Path="tests/CycloneDX.CRA.Validator.Tool.Tests/CycloneDX.CRA.Validator.Tool.Tests.csproj" />
+  </Folder>
+</Solution>

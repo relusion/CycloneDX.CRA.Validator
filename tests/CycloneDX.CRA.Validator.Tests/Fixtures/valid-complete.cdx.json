@@ -1,0 +1,130 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:3e671687-395b-41f5-a30f-a58921a69b79",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2024-01-15T10:30:00Z",
+    "component": {
+      "type": "application",
+      "name": "my-app",
+      "version": "1.0.0",
+      "bom-ref": "my-app-ref",
+      "purl": "pkg:npm/my-app@1.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "supplier": {
+        "name": "My Company",
+        "url": ["https://mycompany.com"],
+        "contact": [
+          {
+            "name": "Dev Team",
+            "email": "dev@mycompany.com"
+          }
+        ]
+      },
+      "properties": [
+        { "name": "bsi:component:executable", "value": "executable" },
+        { "name": "bsi:component:archive", "value": "no archive" },
+        { "name": "bsi:component:structured", "value": "structured" },
+        { "name": "bsi:component:filename", "value": "my-app.exe" },
+        { "name": "bsi:component:associatedLicences", "value": "MIT" }
+      ]
+    },
+    "authors": [
+      {
+        "name": "Dev Team",
+        "email": "dev@mycompany.com"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "express",
+      "version": "4.18.2",
+      "bom-ref": "express-ref",
+      "purl": "pkg:npm/express@4.18.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "supplier": {
+        "name": "Express.js",
+        "url": ["https://expressjs.com"]
+      },
+      "properties": [
+        { "name": "bsi:component:executable", "value": "non-executable" },
+        { "name": "bsi:component:archive", "value": "archive" },
+        { "name": "bsi:component:structured", "value": "structured" },
+        { "name": "bsi:component:filename", "value": "express.js" },
+        { "name": "bsi:component:associatedLicences", "value": "MIT" }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "lodash",
+      "version": "4.17.21",
+      "bom-ref": "lodash-ref",
+      "purl": "pkg:npm/lodash@4.17.21",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "supplier": {
+        "name": "Lodash",
+        "url": ["https://lodash.com"]
+      },
+      "properties": [
+        { "name": "bsi:component:executable", "value": "non-executable" },
+        { "name": "bsi:component:archive", "value": "no archive" },
+        { "name": "bsi:component:structured", "value": "structured" },
+        { "name": "bsi:component:filename", "value": "lodash.js" },
+        { "name": "bsi:component:associatedLicences", "value": "MIT" }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "my-app-ref",
+      "dependsOn": ["express-ref", "lodash-ref"]
+    },
+    {
+      "ref": "express-ref",
+      "dependsOn": []
+    },
+    {
+      "ref": "lodash-ref",
+      "dependsOn": []
+    }
+  ]
+}

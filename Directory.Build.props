@@ -1,0 +1,17 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+
+    <!-- Package metadata -->
+    <Authors>CycloneDX</Authors>
+    <Company>CycloneDX</Company>
+    <Copyright>Copyright (c) CycloneDX. All rights reserved.</Copyright>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/relusion/CycloneDX.CRA.Validator</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/relusion/CycloneDX.CRA.Validator</PackageProjectUrl>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+</Project>
